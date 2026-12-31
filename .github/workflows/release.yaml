@@ -160,7 +160,7 @@ jobs:
           DEBEMAIL: "deathangel908@gmail.com"
           DEBFULLNAME: "Andrew Koidan"
         run: |
-          url="https://github.com/akoidan/http-remote-pc-control"
+          url="https://github.com/akoidan/http-remote-pc-control-nodejs"
           tag="${{ github.event.release.tag_name }}"
           wget -q "${url}/releases/download/${tag}/http-remote-pc-control.elf"
           wget -q "${url}/releases/download/${tag}/openapi.json"

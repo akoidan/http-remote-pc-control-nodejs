@@ -6,7 +6,7 @@ tag=NOT_SET
 pkgrel=1
 pkgdesc="HTTP remote PC control tool"
 arch=('x86_64')
-url="https://github.com/akoidan/http-remote-pc-control"
+url="https://github.com/akoidan/http-remote-pc-control-nodejs"
 license=('MIT')
 depends=(
   'libxtst'
